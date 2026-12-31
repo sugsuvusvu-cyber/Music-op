@@ -1,0 +1,6 @@
+{
+  "name": "Neon Music",
+  "description": "A futuristic cyber-neon music player with visualizer equalizer, rotating vinyl album, glowing effects, and customizable playlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
